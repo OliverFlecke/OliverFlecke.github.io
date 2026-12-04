@@ -5,19 +5,6 @@
 	"rebaseWhen": "behind-base-branch",
 	"postUpdateOptions": ["pnpmDedupe"],
 	"lockFileMaintenance": { "enabled": true, "automerge": true },
-	"customManagers": [
-		{
-			"customType": "regex",
-			"description": "keep hk.pkl amends/import versions in sync with the hk release",
-			"managerFilePatterns": ["/(^|/)hk\\.pkl$/"],
-			"matchStrings": [
-				"download/v(?<currentValue>\\d+\\.\\d+\\.\\d+)/hk@",
-				"/hk@(?<currentValue>\\d+\\.\\d+\\.\\d+)#"
-			],
-			"depNameTemplate": "jdx/hk",
-			"datasourceTemplate": "github-releases"
-		}
-	],
 	"prConcurrentLimit": 5,
 	"prHourlyLimit": 0,
 	"minimumReleaseAge": "1 day",
@@ -48,7 +35,21 @@
 			"description": "npm: wait 7 days before raising major update PRs",
 			"matchManagers": ["npm"],
 			"matchUpdateTypes": ["major"],
-			"minimumReleaseAge": "7 days"
+			"minimumReleaseAge": "7 days",
+			"reviewers": ["OliverFlecke"]
+		}
+	],
+	"customManagers": [
+		{
+			"customType": "regex",
+			"description": "keep hk.pkl amends/import versions in sync with the hk release",
+			"managerFilePatterns": ["/(^|/)hk\\.pkl$/"],
+			"matchStrings": [
+				"download/v(?<currentValue>\\d+\\.\\d+\\.\\d+)/hk@",
+				"/hk@(?<currentValue>\\d+\\.\\d+\\.\\d+)#"
+			],
+			"depNameTemplate": "jdx/hk",
+			"datasourceTemplate": "github-releases"
 		}
 	]
 }
