@@ -1,3 +1,4 @@
+---
 name: Build and deploy
 
 on:
@@ -17,7 +18,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: jdx/mise-action@v5.5.0
         with:
-          install_args: pnpm node
+          install_args: pnpm node biome
       - run: pnpm install --frozen-lockfile
       - run: pnpm fmt
 
@@ -27,7 +28,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: jdx/mise-action@v5.5.0
         with:
-          install_args: pnpm node
+          install_args: pnpm node biome
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
 
