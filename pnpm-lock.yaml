@@ -16,7 +16,7 @@ importers:
         version: 10.1.0
       cssnano:
         specifier: ^10.0.0
-        version: 10.1.0(postcss@8.5.34)
+        version: 10.1.1(postcss@8.5.34)
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -255,8 +255,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  cssnano@10.1.0:
-    resolution: {integrity: sha512-aOiQXXC3wYkxLRizjNgyCVewbnkORJxa/tfAlMIagHrJvihzkhlzHDd2gm+qs5yLUXTQDB96BhWORCa8t2kVfg==}
+  cssnano@10.1.1:
+    resolution: {integrity: sha512-zYenkTu+/EP6oYn48ysClhPMxBRBTgyUqUS7kVLdnFVFDNDJAg7FyYKoRfdqobK+j0TVe19juq61CgtUfO2uXw==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
     peerDependencies:
       postcss: ^8.5.34
@@ -660,7 +660,7 @@ snapshots:
       tree-kill: 1.2.2
       yargs: 18.2.0
 
-  cssnano@10.1.0(postcss@8.5.34):
+  cssnano@10.1.1(postcss@8.5.34):
     dependencies:
       '@colordx/core': 7.5.0
       '@csstools/css-tokenizer': 4.0.3
